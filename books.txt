@@ -1,0 +1,6 @@
+Printed|The Great Gatsby|F. Scott Fitzgerald|Fiction|180
+EBook|Quantum Physics 101|Albert Einstein|Science|4.5
+Printed|The Hobbit|J.R.R. Tolkien|Fiction|310
+Printed|The Hound of the Baskervilles|Arthur Conan Doyle|Mystery|256
+Printed|Steve Jobs|Walter Isaacson|Biography|656
+Printed|Dracula|Bram Stoker|Fiction|512
